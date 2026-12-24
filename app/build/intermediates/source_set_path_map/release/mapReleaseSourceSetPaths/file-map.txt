@@ -1,0 +1,7 @@
+org.midtoad.fixedgears2.app-pngs-0 /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/build/generated/res/pngs/release
+org.midtoad.fixedgears2.app-resValues-1 /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/build/generated/res/resValues/release
+org.midtoad.fixedgears2.app-mergeReleaseResources-2 /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+org.midtoad.fixedgears2.app-mergeReleaseResources-3 /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+org.midtoad.fixedgears2.app-release-4 /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/build/intermediates/merged_res/release/mergeReleaseResources
+org.midtoad.fixedgears2.app-main-5 /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/res
+org.midtoad.fixedgears2.app-release-6 /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/release/res

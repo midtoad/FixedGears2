@@ -1,0 +1,157 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:3:1-81:12
+INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:3:1-81:12
+INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:3:1-81:12
+INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:3:1-81:12
+	package
+		INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:3:11-69
+	android:installLocation
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:4:2-32
+application
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:5:5-75:19
+INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:5:5-75:19
+	android:extractNativeLibs
+		INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml
+	android:label
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:8:3-35
+	android:exported
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:6:3-27
+	android:icon
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:7:3-43
+activity#org.midtoad.fixedgears2.FixedGears
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:9:9-21:20
+	android:screenOrientation
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:15:6-42
+	android:label
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:11:15-47
+	android:versionName
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:13:6-43
+	android:exported
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:10:6-29
+	android:versionCode
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:12:15-56
+	android:configChanges
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:14:6-36
+	android:name
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:9:19-68
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:17:13-20:29
+action#android.intent.action.MAIN
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:18:17-69
+	android:name
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:18:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:19:17-77
+	android:name
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:19:27-74
+activity#org.midtoad.fixedgears2.About
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:23:9-28:20
+	android:label
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:24:15-50
+	android:configChanges
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:26:6-36
+	android:theme
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:25:15-58
+	android:name
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:23:19-40
+activity#org.midtoad.fixedgears2.Tire
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:29:9-34:20
+	android:label
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:30:15-49
+	android:configChanges
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:32:6-36
+	android:theme
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:31:15-58
+	android:name
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:29:19-39
+activity#org.midtoad.fixedgears2.Speed
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:35:9-40:20
+	android:label
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:36:15-50
+	android:configChanges
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:38:6-36
+	android:theme
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:37:15-58
+	android:name
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:35:19-40
+activity#org.midtoad.fixedgears2.Skids
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:41:9-46:20
+	android:label
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:42:15-49
+	android:configChanges
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:44:6-36
+	android:theme
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:43:15-58
+	android:name
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:41:19-40
+activity#org.midtoad.fixedgears2.SkidsView
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:47:9-53:20
+	android:screenOrientation
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:48:6-42
+	android:label
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:49:15-49
+	android:configChanges
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:51:6-36
+	android:theme
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:50:15-58
+	android:name
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:47:19-44
+activity#org.midtoad.fixedgears2.Drivetrain
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:54:9-58:20
+	android:label
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:55:15-55
+	android:configChanges
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:56:6-36
+	android:name
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:54:19-45
+activity#org.midtoad.fixedgears2.Alternate
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:59:9-63:20
+	android:label
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:60:15-54
+	android:configChanges
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:61:6-36
+	android:name
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:59:19-44
+activity#org.midtoad.fixedgears2.Help
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:64:9-69:20
+	android:label
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:65:12-46
+	android:configChanges
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:67:6-36
+	android:theme
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:66:15-58
+	android:name
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:64:19-39
+activity#org.midtoad.fixedgears2.EditPreferences
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:70:9-74:20
+	android:label
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:71:12-53
+	android:configChanges
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:72:6-36
+	android:name
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:70:19-50
+supports-screens
+ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:76:2-80:33
+	android:largeScreens
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:78:3-30
+	android:smallScreens
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:80:3-30
+	android:normalScreens
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:79:3-31
+	android:anyDensity
+		ADDED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:77:3-28
+uses-sdk
+INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml
+INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml

@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout_about.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout/about.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/menu_option.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/menu/option.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/xml_preferences.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/xml/preferences.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout-land_main.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout-land/main.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout_drivetrain.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout/drivetrain.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout_skids.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout/skids.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout_speed1.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout/speed1.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout_alternate.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout/alternate.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/drawable-nodpi_ic_menu_help16.png.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/drawable-nodpi/ic_menu_help16.png"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout_drivetrain1.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout/drivetrain1.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout_help.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout/help.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout_main.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout/main.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/drawable_icon_fixedgears.png.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/drawable/icon_fixedgears.png"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout-land_drivetrain.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout-land/drivetrain.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/drawable-nodpi_icon.png.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/drawable-nodpi/icon.png"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout_speed.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout/speed.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/drawable_icon.png.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/drawable/icon.png"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/drawable-nodpi_icon_fixedgears.png.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/drawable-nodpi/icon_fixedgears.png"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout-land_alternate.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout-land/alternate.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout-ldpi_main.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout-ldpi/main.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/drawable_ic_menu_help16.png.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/drawable/ic_menu_help16.png"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout-land_speed.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout-land/speed.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-debug-4:/layout_tire.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-6:/layout/tire.xml"
+    }
+]

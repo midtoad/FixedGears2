@@ -1,0 +1,10 @@
+-keep class org.midtoad.fixedgears2.About { <init>(); }
+-keep class org.midtoad.fixedgears2.Alternate { <init>(); }
+-keep class org.midtoad.fixedgears2.Drivetrain { <init>(); }
+-keep class org.midtoad.fixedgears2.EditPreferences { <init>(); }
+-keep class org.midtoad.fixedgears2.FixedGears { <init>(); }
+-keep class org.midtoad.fixedgears2.Help { <init>(); }
+-keep class org.midtoad.fixedgears2.Skids { <init>(); }
+-keep class org.midtoad.fixedgears2.SkidsView { <init>(); }
+-keep class org.midtoad.fixedgears2.Speed { <init>(); }
+-keep class org.midtoad.fixedgears2.Tire { <init>(); }

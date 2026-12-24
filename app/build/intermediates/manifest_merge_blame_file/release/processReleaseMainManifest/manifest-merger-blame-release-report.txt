@@ -1,0 +1,157 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!-- version is  in strings.xml -->
+3<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+4    package="org.midtoad.fixedgears2"
+5    android:installLocation="auto"
+6    android:versionCode="3"
+7    android:versionName="1.29" >
+8
+9    <uses-sdk
+10        android:minSdkVersion="28"
+11        android:targetSdkVersion="36" />
+12
+13    <supports-screens
+13-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:76:2-80:33
+14        android:anyDensity="true"
+14-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:77:3-28
+15        android:largeScreens="true"
+15-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:78:3-30
+16        android:normalScreens="true"
+16-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:79:3-31
+17        android:smallScreens="true" />
+17-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:80:3-30
+18
+19    <application
+19-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:5:5-75:19
+20        android:exported="false"
+20-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:6:3-27
+21        android:extractNativeLibs="false"
+22        android:icon="@drawable/icon_fixedgears"
+22-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:7:3-43
+23        android:label="@string/app_name" >
+23-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:8:3-35
+24        <activity
+24-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:9:9-21:20
+25            android:name="org.midtoad.fixedgears2.FixedGears"
+25-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:9:19-68
+26            android:configChanges="locale"
+26-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:14:6-36
+27            android:exported="true"
+27-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:10:6-29
+28            android:label="@string/app_name"
+28-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:11:15-47
+29            android:screenOrientation="portrait"
+29-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:15:6-42
+30            android:versionCode="@string/version_num"
+30-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:12:15-56
+31            android:versionName="@string/version" >
+31-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:13:6-43
+32            <intent-filter>
+32-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:17:13-20:29
+33                <action android:name="android.intent.action.MAIN" />
+33-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:18:17-69
+33-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:18:25-66
+34
+35                <category android:name="android.intent.category.LAUNCHER" />
+35-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:19:17-77
+35-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:19:27-74
+36            </intent-filter>
+37        </activity>
+38        <activity
+38-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:23:9-28:20
+39            android:name="org.midtoad.fixedgears2.About"
+39-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:23:19-40
+40            android:configChanges="locale"
+40-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:26:6-36
+41            android:label="@string/about_title"
+41-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:24:15-50
+42            android:theme="@android:style/Theme.Dialog" >
+42-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:25:15-58
+43        </activity>
+44        <activity
+44-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:29:9-34:20
+45            android:name="org.midtoad.fixedgears2.Tire"
+45-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:29:19-39
+46            android:configChanges="locale"
+46-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:32:6-36
+47            android:label="@string/tire_title"
+47-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:30:15-49
+48            android:theme="@android:style/Theme.Dialog" >
+48-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:31:15-58
+49        </activity>
+50        <activity
+50-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:35:9-40:20
+51            android:name="org.midtoad.fixedgears2.Speed"
+51-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:35:19-40
+52            android:configChanges="locale"
+52-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:38:6-36
+53            android:label="@string/speed_title"
+53-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:36:15-50
+54            android:theme="@android:style/Theme.Dialog" >
+54-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:37:15-58
+55        </activity>
+56        <activity
+56-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:41:9-46:20
+57            android:name="org.midtoad.fixedgears2.Skids"
+57-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:41:19-40
+58            android:configChanges="locale"
+58-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:44:6-36
+59            android:label="@string/skid_title"
+59-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:42:15-49
+60            android:theme="@android:style/Theme.Dialog" >
+60-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:43:15-58
+61        </activity>
+62        <activity
+62-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:47:9-53:20
+63            android:name="org.midtoad.fixedgears2.SkidsView"
+63-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:47:19-44
+64            android:configChanges="locale"
+64-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:51:6-36
+65            android:label="@string/skid_title"
+65-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:49:15-49
+66            android:screenOrientation="portrait"
+66-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:48:6-42
+67            android:theme="@android:style/Theme.Dialog" >
+67-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:50:15-58
+68        </activity>
+69        <activity
+69-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:54:9-58:20
+70            android:name="org.midtoad.fixedgears2.Drivetrain"
+70-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:54:19-45
+71            android:configChanges="locale"
+71-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:56:6-36
+72            android:label="@string/drivetrain_title" >
+72-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:55:15-55
+73        </activity>
+74        <activity
+74-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:59:9-63:20
+75            android:name="org.midtoad.fixedgears2.Alternate"
+75-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:59:19-44
+76            android:configChanges="locale"
+76-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:61:6-36
+77            android:label="@string/alternate_title" >
+77-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:60:15-54
+78        </activity>
+79        <activity
+79-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:64:9-69:20
+80            android:name="org.midtoad.fixedgears2.Help"
+80-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:64:19-39
+81            android:configChanges="locale"
+81-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:67:6-36
+82            android:label="@string/help_title"
+82-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:65:12-46
+83            android:theme="@android:style/Theme.Dialog" >
+83-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:66:15-58
+84        </activity>
+85        <activity
+85-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:70:9-74:20
+86            android:name="org.midtoad.fixedgears2.EditPreferences"
+86-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:70:19-50
+87            android:configChanges="locale"
+87-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:72:6-36
+88            android:label="@string/preferences_title" >
+88-->/Users/midtoad1/AndroidstudioProjects/FixedGears2/app/src/main/AndroidManifest.xml:71:12-53
+89        </activity>
+90    </application>
+91
+92</manifest>

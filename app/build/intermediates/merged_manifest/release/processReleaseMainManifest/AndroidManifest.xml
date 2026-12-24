@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- version is  in strings.xml -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.midtoad.fixedgears2"
+    android:installLocation="auto"
+    android:versionCode="3"
+    android:versionName="1.29" >
+
+    <uses-sdk
+        android:minSdkVersion="28"
+        android:targetSdkVersion="36" />
+
+    <supports-screens
+        android:anyDensity="true"
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:smallScreens="true" />
+
+    <application
+        android:exported="false"
+        android:extractNativeLibs="false"
+        android:icon="@drawable/icon_fixedgears"
+        android:label="@string/app_name" >
+        <activity
+            android:name="org.midtoad.fixedgears2.FixedGears"
+            android:configChanges="locale"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:versionCode="@string/version_num"
+            android:versionName="@string/version" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="org.midtoad.fixedgears2.About"
+            android:configChanges="locale"
+            android:label="@string/about_title"
+            android:theme="@android:style/Theme.Dialog" >
+        </activity>
+        <activity
+            android:name="org.midtoad.fixedgears2.Tire"
+            android:configChanges="locale"
+            android:label="@string/tire_title"
+            android:theme="@android:style/Theme.Dialog" >
+        </activity>
+        <activity
+            android:name="org.midtoad.fixedgears2.Speed"
+            android:configChanges="locale"
+            android:label="@string/speed_title"
+            android:theme="@android:style/Theme.Dialog" >
+        </activity>
+        <activity
+            android:name="org.midtoad.fixedgears2.Skids"
+            android:configChanges="locale"
+            android:label="@string/skid_title"
+            android:theme="@android:style/Theme.Dialog" >
+        </activity>
+        <activity
+            android:name="org.midtoad.fixedgears2.SkidsView"
+            android:configChanges="locale"
+            android:label="@string/skid_title"
+            android:screenOrientation="portrait"
+            android:theme="@android:style/Theme.Dialog" >
+        </activity>
+        <activity
+            android:name="org.midtoad.fixedgears2.Drivetrain"
+            android:configChanges="locale"
+            android:label="@string/drivetrain_title" >
+        </activity>
+        <activity
+            android:name="org.midtoad.fixedgears2.Alternate"
+            android:configChanges="locale"
+            android:label="@string/alternate_title" >
+        </activity>
+        <activity
+            android:name="org.midtoad.fixedgears2.Help"
+            android:configChanges="locale"
+            android:label="@string/help_title"
+            android:theme="@android:style/Theme.Dialog" >
+        </activity>
+        <activity
+            android:name="org.midtoad.fixedgears2.EditPreferences"
+            android:configChanges="locale"
+            android:label="@string/preferences_title" >
+        </activity>
+    </application>
+
+</manifest>

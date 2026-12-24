@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="/Users/midtoad1/AndroidstudioProjects/FixedGears2/app"
+    name=":app"
+    type="APP"
+    maven="FixedGears2:app:unspecified"
+    agpVersion="8.11.1"
+    buildFolder="build"
+    bootClassPath="/Users/midtoad1/Library/Android/sdk/platforms/android-36/android.jar:/Users/midtoad1/Library/Android/sdk/build-tools/35.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-36">
+  <lintOptions
+      absolutePaths="true"
+      quiet="true"
+      ignoreWarnings="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

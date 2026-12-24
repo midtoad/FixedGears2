@@ -1,0 +1,46 @@
+apply plugin: 'com.android.application'
+apply plugin: 'org.jetbrains.kotlin.android'
+
+android {
+    signingConfigs {
+        debug {
+            storeFile file('/Users/midtoad1/FixedGears.jks')
+            storePassword 'Open5-Celibacy3-Unengaged0-Expedited4'
+            keyAlias 'key0'
+            keyPassword 'R1d3EveryDay!'
+        }
+    }
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "org.midtoad.fixedgears2"
+        minSdkVersion 28
+        targetSdkVersion 36
+        versionCode 3
+        versionName "1.29"
+        testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+    }
+
+buildTypes {
+    release {
+        minifyEnabled true
+        //runProguard false
+        proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.txt'
+    }
+}
+
+
+    namespace 'org.midtoad.fixedgears2'
+    lint {
+        abortOnError false
+        checkOnly 'NewApi', 'InlinedApi'
+        ignoreWarnings true
+        quiet true
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+
+
+}
+

@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/drawable-nodpi_icon.png.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/drawable-nodpi/icon.png"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/drawable-nodpi_icon_fixedgears.png.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/drawable-nodpi/icon_fixedgears.png"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout-land_drivetrain.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout-land/drivetrain.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/xml_preferences.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/xml/preferences.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/drawable-nodpi_ic_menu_help16.png.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/drawable-nodpi/ic_menu_help16.png"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout_help.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout/help.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout-land_main.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout-land/main.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout-land_speed.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout-land/speed.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout_drivetrain.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout/drivetrain.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout_drivetrain1.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout/drivetrain1.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout-ldpi_main.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout-ldpi/main.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/menu_option.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/menu/option.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout_skids.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout/skids.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout_main.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout/main.xml"
+    },
+    {
+        "merged": "org.midtoad.fixedgears2.app-release-4:/layout_speed.xml.flat",
+        "source": "org.midtoad.fixedgears2.app-main-5:/layout/speed.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/drawable_icon.png.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/drawable/icon.png"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout_alternate.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout/alternate.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/drawable_icon_fixedgears.png.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/drawable/icon_fixedgears.png"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout_speed.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout/speed.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout_tire.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout/tire.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/drawable_ic_menu_help16.png.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/drawable/ic_menu_help16.png"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout-land_alternate.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout-land/alternate.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout_speed1.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout/speed1.xml"
+    },
+    {
+        "merged": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-release-4:/layout_about.xml.flat",
+        "source": "/Users/midtoad1/.gradle/daemon/8.13/org.midtoad.fixedgears2.app-main-5:/layout/about.xml"
+    }
+]

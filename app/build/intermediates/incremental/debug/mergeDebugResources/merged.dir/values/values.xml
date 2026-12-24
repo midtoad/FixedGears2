@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="CHAINRINGS">
+		<item>20</item>
+		<item>21</item>
+		<item>22</item>
+		<item>23</item>
+		<item>24</item>
+		<item>25</item>
+		<item>26</item>
+		<item>27</item>
+		<item>28</item>
+		<item>29</item>
+		<item>30</item>
+		<item>31</item>
+		<item>32</item>
+		<item>33</item>
+		<item>34</item>
+		<item>35</item>
+		<item>36</item>
+		<item>37</item>
+		<item>38</item>
+		<item>39</item>
+		<item>40</item>
+		<item>41</item>
+		<item>42</item>
+		<item>43</item>
+		<item>44</item>
+		<item>45</item>
+		<item>46</item>
+		<item>47</item>
+		<item>48</item>
+		<item>49</item>
+		<item>50</item>
+		<item>51</item>
+		<item>52</item>
+		<item>53</item>
+		<item>54</item>
+		<item>55</item>
+		<item>56</item>
+		<item>57</item>
+		<item>58</item>
+		<item>59</item>
+		<item>60</item>
+		<item>61</item>
+		<item>62</item>
+		<item>63</item>
+		<item>64</item>
+		<item>65</item>
+		<item>66</item>
+		<item>67</item>
+		<item>68</item>
+		<item>69</item>
+		<item>70</item>
+		<item>71</item>
+		<item>72</item>
+	</string-array>
+    <string-array name="COGS">
+		<item>8</item>
+		<item>9</item>
+		<item>10</item>
+		<item>11</item>
+		<item>12</item>
+		<item>13</item>
+		<item>14</item>
+		<item>15</item>
+		<item>16</item>
+		<item>17</item>
+		<item>18</item>
+		<item>19</item>
+		<item>20</item>
+		<item>21</item>
+		<item>22</item>
+		<item>23</item>
+		<item>24</item>
+		<item>25</item>
+		<item>26</item>
+		<item>27</item>
+		<item>28</item>
+		<item>29</item>
+		<item>30</item>
+		<item>31</item>
+		<item>32</item>
+		<item>33</item>
+		<item>34</item>
+		<item>35</item>
+		<item>36</item>
+	</string-array>
+    <string-array name="CRANKS">
+		<item>135.0</item>
+		<item>140.0</item>
+		<item>145.0</item>
+		<item>150.0</item>
+		<item>155.0</item>
+		<item>160.0</item>
+		<item>162.5</item>
+		<item>165.0</item>
+		<item>167.5</item>
+		<item>170.0</item>
+		<item>172.5</item>
+		<item>175.0</item>
+		<item>177.5</item>
+		<item>180.0</item>
+		<item>182.5</item>
+		<item>185.0</item>
+		<item>187.5</item>
+		<item>190.0</item>
+	</string-array>
+    <string-array name="DIAMETERS">
+		<item>742</item>
+		<item>734</item>
+		<item>726</item>
+		<item>720</item>
+		<item>720</item>
+		<item>712</item>
+		<item>730</item>
+		<item>710</item>
+		<item>706</item>
+		<item>715</item>
+		<item>702</item>
+		<item>663</item>
+		<item>698</item>
+		<item>716</item>
+		<item>692</item>
+		<item>692</item>
+		<item>711</item>
+		<item>686</item>
+		<item>682</item>
+		<item>691</item>
+		<item>678</item>
+		<item>672</item>
+		<item>668</item>
+		<item>666</item>
+		<item>662</item>
+		<item>660</item>
+		<item>658</item>
+		<item>665</item>
+		<item>678</item>
+		<item>689</item>
+		<item>664</item>
+		<item>670</item>
+		<item>660</item>
+		<item>664</item>
+		<item>671</item>
+		<item>648</item>
+		<item>689</item>
+		<item>627</item>
+		<item>627</item>
+		<item>621</item>
+		<item>617</item>
+		<item>611</item>
+		<item>597</item>
+		<item>614</item>
+		<item>610</item>
+		<item>615</item>
+		<item>610</item>
+		<item>605</item>
+		<item>564</item>
+		<item>572</item>
+		<item>564</item>
+		<item>572</item>
+		<item>506</item>
+		<item>514</item>
+		<item>445</item>
+		<item>470</item>
+		<item>464</item>
+		<item>508</item>
+		<item>414</item>
+		<item>404</item>
+		<item>362</item>
+		<item>188</item>
+		<item>737</item>
+		<item>738</item>
+		<item>738</item>
+		<item>734</item>
+		<item>726</item>
+		<item>722</item>
+		<item>732</item>
+		<item>730</item>
+		<item>724</item>
+		<item>722</item>
+		<item>711</item>
+		<item>730</item>
+		<item>692</item>
+		<item>711</item>
+		<item>715</item>
+		<item>691</item>
+		<item>716</item>
+		<item>711</item>
+		<item>686</item>
+		<item>689</item>
+		<item>687</item>
+		<item>700</item>
+		<item>694</item>
+		<item>686</item>
+		<item>686</item>
+		<item>680</item>
+		<item>670</item>
+		<item>660</item>
+		<item>683</item>
+		<item>679</item>
+		<item>685</item>
+		<item>673</item>
+		<item>659</item>
+		<item>667</item>
+		<item>659</item>
+		<item>654</item>
+		<item>653</item>
+		<item>679</item>
+		<item>665</item>
+		<item>678</item>
+		<item>665</item>
+		<item>639</item>
+		<item>663</item>
+		<item>635</item>
+		<item>639</item>
+		<item>635</item>
+		<item>670</item>
+		<item>665</item>
+		<item>664</item>
+		<item>607</item>
+		<item>623</item>
+		<item>623</item>
+		<item>664</item>
+		<item>660</item>
+		<item>648</item>
+		<item>623</item>
+		<item>615</item>
+		<item>671</item>
+		<item>661</item>
+		<item>621</item>
+		<item>619</item>
+		<item>609</item>
+		<item>617</item>
+		<item>611</item>
+		<item>610</item>
+		<item>623</item>
+		<item>621</item>
+		<item>615</item>
+		<item>603</item>
+		<item>607</item>
+		<item>607</item>
+		<item>607</item>
+		<item>601</item>
+		<item>595</item>
+		<item>615</item>
+		<item>614</item>
+		<item>597</item>
+		<item>587</item>
+		<item>614</item>
+		<item>610</item>
+		<item>610</item>
+		<item>604</item>
+		<item>614</item>
+		<item>620</item>
+		<item>621</item>
+		<item>615</item>
+		<item>594</item>
+		<item>584</item>
+		<item>578</item>
+		<item>560</item>
+		<item>605</item>
+		<item>570</item>
+		<item>571</item>
+		<item>545</item>
+		<item>572</item>
+		<item>562</item>
+		<item>572</item>
+		<item>564</item>
+		<item>575</item>
+		<item>563</item>
+		<item>572</item>
+		<item>565</item>
+		<item>508</item>
+		<item>520</item>
+		<item>518</item>
+		<item>520</item>
+		<item>514</item>
+		<item>514</item>
+		<item>514</item>
+		<item>508</item>
+		<item>508</item>
+		<item>510</item>
+		<item>506</item>
+		<item>502</item>
+		<item>500</item>
+		<item>498</item>
+		<item>500</item>
+		<item>494</item>
+		<item>506</item>
+		<item>513</item>
+		<item>508</item>
+		<item>494</item>
+		<item>490</item>
+		<item>512</item>
+		<item>512</item>
+		<item>514</item>
+		<item>525</item>
+		<item>512</item>
+		<item>517</item>
+		<item>515</item>
+		<item>509</item>
+		<item>462</item>
+		<item>506</item>
+		<item>462</item>
+		<item>463</item>
+		<item>455</item>
+		<item>449</item>
+		<item>443</item>
+		<item>435</item>
+		<item>411</item>
+		<item>480</item>
+		<item>470</item>
+		<item>480</item>
+		<item>470</item>
+		<item>433</item>
+		<item>422</item>
+		<item>413</item>
+		<item>393</item>
+		<item>405</item>
+		<item>411</item>
+		<item>409</item>
+		<item>342</item>
+		<item>414</item>
+		<item>362</item>
+		<item>372</item>
+		<item>372</item>
+		<item>327</item>
+		<item>317</item>
+		<item>260</item>
+		<item>282</item>
+		<item>258</item>
+		<item>218</item>
+		<item>218</item>
+		<item>201</item>
+		<item>188</item>
+		<item>676</item>
+		<item>670</item>
+	</string-array>
+    <string-array name="TIRES">
+		<item>700 x 60c (60-622) </item>
+		<item>700 x 56c (56-622) </item>
+		<item>700 x 52c (50-622)</item>
+		<item>700 x 50c (50-622)</item>
+		<item>700 x 49c (49-622)</item>
+		<item>700 x 45c (45-622)</item>
+		<item>700 x 44a (44-642)</item>
+		<item>700 x 44c (44-622)</item>
+		<item>700 x 42c (42-622) </item>
+		<item>700 x 40b (40-635) </item>
+		<item>700 x 40c (40-622) </item>
+		<item>700 x 40d (40-583) </item>
+		<item>700 x 38c (38-622) </item>
+		<item>700 x 37a (37-642) </item>
+		<item>700 x 37c (37-622) </item>
+		<item>700 x 35c (35-622) </item>
+		<item>700 x 32 (32-647) </item>
+		<item>700 x 32c (32-622) </item>
+		<item>700 x 30c (30-622) </item>
+		<item>700 x 28b (28-622) </item>
+		<item>700 x 28c (28-622) </item>
+		<item>700 x 25c (25-622) </item>
+		<item>700 x 23c (23-622) </item>
+		<item>700 x 22c (22-622) </item>
+		<item>700 x 20c (20-622) </item>
+		<item>700 x 19c (19-622) </item>
+		<item>700 x 18c (18-622) </item>
+		<item>650 x 47c (47-571) (26in. road/tri.)</item>
+		<item>650 x 47b (40-584) (26in. road/tri.)</item>
+		<item>650 x 45 (45-599) (26in. road/tri.)</item>
+		<item>650 x 40b (40-584) (26in. road/tri.)</item>
+		<item>650 x 40a (40-590) (26in. road/tri.)</item>
+		<item>650 x 38b (38-584) (26in. road/tri.)</item>
+		<item>650 x 37a (37-590) (26in. road/tri.)</item>
+		<item>650 x 37 (37-597) (26in. road/tri.)</item>
+		<item>650 x 32b (32-584) (26in. road/tri.)</item>
+		<item>650 x 32 (40-609) (26in. road/tri.)</item>
+		<item>650 x 32 (32-597) (26in. road/tri.)</item>
+		<item>650 x 28c (28-571 (26in. road/tri.)</item>
+		<item>650 x 25c (25-571 (26in. road/tri).</item>
+		<item>650 x 23c (23-571 (26in. road/tri.)</item>
+		<item>650 x 20c (20-571 (26in. road/tri.)</item>
+		<item>600 x 45 (45-507) </item>
+		<item>600 x 40b (40-534) </item>
+		<item>600 x 38b (38-534) </item>
+		<item>600 x 37a (37-541) </item>
+		<item>600 x 35a (32-540) </item>
+		<item>600 x 32a (32-541) </item>
+		<item>550 x 44c (47-470) </item>
+		<item>550 x 44b (44-484) </item>
+		<item>550 x 37a (37-490) </item>
+		<item>550 x 32 (32-508) </item>
+		<item>500 x 50 (50-406) </item>
+		<item>500 x 37a (37-440) </item>
+		<item>450 x 45 (43-355) </item>
+		<item>450 x 40a (40-390) </item>
+		<item>450 x 37a (37-390) </item>
+		<item>428 x 40 (40-428) </item>
+		<item>400 x 37a (37-340) </item>
+		<item>400 x 32a (32-340) </item>
+		<item>350 x 37 (37-288) </item>
+		<item>200 x 47 (47-94) </item>
+		<item>36 x 2.25 (57-787) </item>
+		<item> 32 x 2.125 (54-686) </item>
+		<item>29 in. (nominal)</item>
+		<item> 29 x 3.0 (75-622) </item>
+		<item> 29 x 2.7 (70-622) </item>
+		<item> 29 x 2.3 (60-622) </item>
+		<item>29 x 2.35 (58-622) </item>
+		<item>29 x 2.3 (58-622) </item>
+		<item>29 x 2.3 (56-622) </item>
+		<item>29 x 2.3 (52-622) </item>
+		<item>29 x 2.3 (50-622) </item>
+		<item>29 x 2.25 (55-622) </item>
+		<item>29 x 2.1 (54-622) </item>
+		<item>29 x 2.1 (51-622) </item>
+		<item>29 x 2.0 (50-622) </item>
+		<item> 29 x 1.9 (47-622) </item>
+		<item>28 in. (nominal)</item>
+		<item>28 x 1 3/4 (44-642) </item>
+		<item>28 x 1 3/4 (35-622) </item>
+		<item>28 x 1 5/8 (44-623) </item>
+		<item>28 x 1 1/2 (40-635) </item>
+		<item>28 x 1 1/2 (28-635) </item>
+		<item>28 x 1 3/8 (37-642) </item>
+		<item>28 x 1 1/4 (32-647) </item>
+		<item>27 in. (nominal)</item>
+		<item>27 x 1 1/2 (40-609) </item>
+		<item>27 x 1 1/2 (40-607) </item>
+		<item>27 x 1 3/8 (35-630) </item>
+		<item>27 x 1 1/4 (32-630) </item>
+		<item>27 x 1 1/4 (28-630) </item>
+		<item>27 x 1 1/8 (28-630) </item>
+		<item>27 x 1    (25-630) </item>
+		<item>27 x 1    (20-630) </item>
+		<item>26 in. (nominal)</item>
+		<item>26 x 2.5 (62-559) (MTB) </item>
+		<item>26 x 2.35 (60-559) (MTB) </item>
+		<item>26 x 2.25 (62-561) </item>
+		<item>26 x 2.125 (57-559) (MTB) </item>
+		<item>26 x 2.125 (54-559) (MTB) </item>
+		<item>26 x 2.0 (54-559) </item>
+		<item>26 x 1.90 (50-559) (MTB) </item>
+		<item>26 x 1.9 (47-559) (MTB) </item>
+		<item>26 x 1.75 (47-559) </item>
+		<item>26 x 1 3/4 (47-585) </item>
+		<item>26 x 1 3/4 (47-571) </item>
+		<item>26 x 1 5/8 (47-584) </item>
+		<item>26 x 1 5/8 (47-571) </item>
+		<item>26 x 1.60 (40-559) </item>
+		<item>26 x 1.50 (40-583) </item>
+		<item>26 x 1.50 (38-559) </item>
+		<item>26 x 1.5 (40-559) </item>
+		<item>26 x 1.5 (38-559) (MTB) </item>
+		<item>26 x 1 1/2 (40-590) </item>
+		<item>26 x 1 1/2 (40-585) </item>
+		<item>26 x 1 1/2 (40-584) </item>
+		<item>26 x 1 1/2 (37-533) </item>
+		<item>26 x 1.4 (32-559) </item>
+		<item>26 x 1.375 (35-559) </item>
+		<item>26 x 1 3/8 (37-590) </item>
+		<item>26 x 1 3/8 (35-590) </item>
+		<item>26 x 1 3/8 (32-584) </item>
+		<item>26 x 1.25 (32-559) (MTB) </item>
+		<item>26 x 1.25 (28-559) </item>
+		<item>26 x 1 1/4 x 1 3/8 (37-597) </item>
+		<item>26 x 1 1/4 (32-597) </item>
+		<item>26 x 1.2 (31-559) </item>
+		<item>26 x 1.2 (30-559) </item>
+		<item>26 x 1.0  (25-559) (MTB) </item>
+		<item>26 x 1  (23-571) </item>
+		<item>26 x 0 3/4 (20-571) </item>
+		<item>24 in. (nominal) </item>
+		<item>24 x 2.25 (58-507) </item>
+		<item>24 x 2.125 (57-507) </item>
+		<item>24 x 2.1 (54-507) </item>
+		<item>24 x 2 (50-503) </item>
+		<item>24 x 1.95 (50-507) </item>
+		<item>24 x 1.90 (50-507) </item>
+		<item>24 x 1.85 (50-507) </item>
+		<item>24 x 1.75 (47-507) </item>
+		<item>24 x 1.75 (44-507) </item>
+		<item>24 x 1 3/4 (47-521) </item>
+		<item>24 x 1 3/4 (47-520) </item>
+		<item>24 x 1 3/4 (45-507) </item>
+		<item>24 x 1.50 (40-507) </item>
+		<item>24 x 1 1/2 (40-534) </item>
+		<item>24 x 1 1/2 (40-531) </item>
+		<item>24 x 1 1/2 (38-534) </item>
+		<item>24 x 1 1/2 (32-540) </item>
+		<item>24 x 1 3/4 (47-520) </item>
+		<item>24 x 1 3/8 (40-540) </item>
+		<item>24 x 1 3/8 (37-547) </item>
+		<item>24 x 1 3/8 (37-541) </item>
+		<item>24 x 1 3/8 (37-520) </item>
+		<item>24 x 1 1/4 (32-520) </item>
+		<item>24 x 1 1/8 (29-520) </item>
+		<item>24 x 1 1/8 (20-520) </item>
+		<item>24 x 1 (32-541) </item>
+		<item>24 x 1 (25-520) </item>
+		<item>22 x 2.125 (57-457) </item>
+		<item>22 x 1.75 (44-457) </item>
+		<item>22 x 1 5/8 x 1 1/2  (44-484) </item>
+		<item>22 x 1 1/2 (40-482) </item>
+		<item>22 x 1 3/8 x 1 1/4  (37-498) </item>
+		<item>22 x 1 3/8a (37-490) </item>
+		<item>22 x 1 3/8 (37-501) </item>
+		<item>22 x 1 3/8 (37-489) </item>
+		<item>22 x 1 1/4 (32-508) </item>
+		<item>22 x 1 1/4 (32-501) </item>
+		<item>20 in. (nominal) </item>
+		<item>20 x 2.25 (57-406) </item>
+		<item>20 x 2.2 (56-406) </item>
+		<item>20 x 2.125 (57-406) </item>
+		<item>20 x 2.125 (54-406) </item>
+		<item>20 x 2.1 (54-406) </item>
+		<item>20 x 2.0 (54-406) </item>
+		<item>20 x 2 (54-400) </item>
+		<item>20 x 2 (40-428) </item>
+		<item>20 x 1.95 (52-406) </item>
+		<item>20 x 1.95 (50-406) </item>
+		<item>20 x 1.9 (48-406) </item>
+		<item>20 x 1.85 (47-406) </item>
+		<item>20 x 1.8 (46-406) </item>
+		<item>20 x 1.75 (47-406) </item>
+		<item>20 x 1.75 (44-406) (BMX) </item>
+		<item>20 x 1 3/4 (50-406) </item>
+		<item>20 x 1 3/4 (47-419) </item>
+		<item>20 x 1 5/8 x 1 1/2 (40-428) </item>
+		<item>20 x 1.5 (44-406) </item>
+		<item>20 x 1.5 (42-406) </item>
+		<item>20 x 1 1/2 (40-432) </item>
+		<item>20 x 1 1/2 (37-438) </item>
+		<item>20 x 1 3/8 x 1 1/4 (37-440) </item>
+		<item>20 x 1 3/8 (37-451) </item>
+		<item>20 x 1 3/8 (37-438) </item>
+		<item>20 x 1 1/4 (33-451) </item>
+		<item>20 x 1 1/4 (32-451) </item>
+		<item>20 x 1 1/4 (32-445) </item>
+		<item>20 x 1.125 (28-406) </item>
+		<item>20 x 1 1/8 (28-451) </item>
+		<item>20 x 1 1/8 (28-406) (BMX) </item>
+		<item>18 x 2.125 (54-355) </item>
+		<item>18 x 2.0 (50-355) </item>
+		<item>18 x 1.75 (47-355) (BMX) </item>
+		<item>18 x 1.5 (44-355) </item>
+		<item>18 x 1.5 (40-355) </item>
+		<item>18 x 1.125 (28-355) </item>
+		<item>18 x 1 3/8 (40-440) </item>
+		<item>18 x 1 3/8 (40-390) </item>
+		<item>18 x 1 1/4 (40-400) </item>
+		<item>18 x 1 1/4 (40-390) </item>
+		<item>17 x 1 1/4 (32-369) </item>
+		<item>17 x 1 1/4 (28-369) </item>
+		<item>16 x 2.125 (54-305) </item>
+		<item>16 x 1.75 (44-305) (BMX) </item>
+		<item>16 x 1 3/4 (44-317) </item>
+		<item>16 x 1 3/8a (37-337) </item>
+		<item>16 x 1 3/8 (37-335) </item>
+		<item>16 x 1.5 (37-305) </item>
+		<item>16 x 1 1/2 (37-340) </item>
+		<item>14 x 2.1 (54-254) </item>
+		<item>14 x 1 3/8 (37-298) </item>
+		<item>14 x 1 1/4 (37-298) </item>
+		<item>12 1/2 x 2 (62-203) </item>
+		<item>12 1/2 x 1.75 (57-203) </item>
+		<item>10 x 2 (54-152) </item>
+		<item>10 x 1 5/8 (44-194) </item>
+		<item>10 x 1 1/4 (32-194) </item>
+		<item>8 x 1 3/4 (54-110) </item>
+		<item>8 x 1 1/2 (54-110) </item>
+		<item>8 x 1 1/4 (32-137) </item>
+		<item>7 x 1 3/4 (47-94)</item>
+		<item>Tubular  (Wide) </item>
+		<item>Tubular (Narrow) </item>
+	</string-array>
+    <string-array name="distance">
+		<item>m</item> 
+		<item>ft.</item> 
+	</string-array>
+    <string-array name="speed">
+		<item>km/h</item>
+		<item>mph</item>
+	</string-array>
+    <color name="background">#3500ffff</color>
+    <color name="puzzle_background">#ffe6f0ff</color>
+    <color name="puzzle_dark">#6456648f</color>
+    <color name="puzzle_foreground">#ff000000</color>
+    <color name="puzzle_hilite">#ffffffff</color>
+    <color name="puzzle_hint_0">#64ff0000</color>
+    <color name="puzzle_hint_1">#6400ff80</color>
+    <color name="puzzle_hint_2">#2000ff80</color>
+    <color name="puzzle_light">#64c6d4ef</color>
+    <color name="puzzle_selected">#64ff8000</color>
+    <color name="white">#ffffffff</color>
+    <color name="yellow">#ff00ffff</color>
+    <string name="about_label">About</string>
+    <string name="about_text">\
+Fixed Gears 2 is a simple bicycle gearing calculator for
+the Android platform, inspired by Sheldon Brown\'s on-line gear calculator.\n
+For more info, contact:\n fixedgearsapp@gmail.com, and follow us on Twitter at https://x.com/fixedgearsapp
+	</string>
+    <string name="about_title">About Fixed Gears2</string>
+    <string name="all_default">I will use this drivetrain></string>
+    <string name="alternate_cog_init">-tooth cog</string>
+    <string name="alternate_drivetrain">Ring/Cog</string>
+    <string name="alternate_header">Ring|Cog|Gear-In.</string>
+    <string name="alternate_instructions">Choose which element to start from: </string>
+    <string name="alternate_instructions2"> Start with: </string>
+    <string name="alternate_label">Alternate Gearing</string>
+    <string name="alternate_ring_init">-tooth chainring</string>
+    <string name="alternate_text">Find an alternate chainring or sprocket\nwith (nearly) the same gearing as:</string>
+    <string name="alternate_title">Alternate Gearing</string>
+    <string name="app_name">FixedGears2</string>
+    <string name="button_apply">Apply</string>
+    <string name="button_close">Close</string>
+    <string name="button_help">Help</string>
+    <string name="button_view">View</string>
+    <string name="cadence_current_label">Current: </string>
+    <string name="cadence_current_text">Cadence </string>
+    <string name="cadence_default_label">Default: </string>
+    <string name="cadence_default_text">Cadence </string>
+    <string name="cog_label">Rear cog teeth:</string>
+    <string name="copyright_text">\
+The icon is copyright user icontexto (c) at  https://www.deviantart.com/.
+	</string>
+    <string name="crank_label">Crank Length (mm):</string>
+    <string name="currentdefault_label">(Current | Default)</string>
+    <string name="drivetrain_label">Drivetrain / Gearing</string>
+    <string name="drivetrain_title">Drivetrain / Gearing</string>
+    <string name="help_alternate">\
+Say you like a certain drivetrain (say 44/17) and its gearing (about 70 gear-inches) but don\'t have
+44/17 parts lying around. What to do? If you have a 19-tooth cog available, click on the Cog radio-button,
+find the 19-tooth cog, and notice that a 49-tooth chainring gives nearly identical gearing.\n
+Similarly, if you have a 42-tooth chainring lying around, click on the Chainring radio-button and find that a 16-tooth cog
+ will give you nearly 70 gear-inches. Either way, confirm your choice with the skid-patch calculator.
+  </string>
+    <string name="help_development">\
+the distance your rear wheel advances for one revolution of the crank. 
+It\'s equal to the wheel\'s circumference (i.e. diameter x Pi) times gear ratio. \n
+A road bike\'s 52/13 yields: 8.64m.\nA mountain bike\'s 24/28 yields: 1.78m\n
+See https://sheldonbrown.com/gloss_da-o.html#development for more info.</string>
+    <string name="help_gainratio">\
+the distance (say, inches) your rear wheel travels for each inch your pedal travels in its orbit. It\'s a pure ratio.\n\n
+It\'s calculated as the Radius Ratio x Gear Ratio, where:\n
+Radius Ratio = Rear wheel radius / Crank length.\n\n
+See https://sheldonbrown.com/gloss_g.html#gain for more info.
+</string>
+    <string name="help_gearinches">\
+the gear ratio times the diameter of the wheel in inches.\n\n
+Many fixed-gear bikes use 60-80 inches. The lowest gear on most mountain bikes is around 22-26 inches. 
+The highest gear on road racing bikes is usually around 108-110 inches.\n\n
+See https://sheldonbrown.com/gloss_g.html#gearinch for more info.</string>
+    <string name="help_gearratio">\
+the ratio of the number of teeth in your front chainring divided by
+the number in your rear cog.\n\n
+Examples:\n
+52/13 = 4:1 = 4.0\n
+48/16 = 3:1 = 3.0\n
+44/20 = 22/10 = 2.2</string>
+    <string name="help_label">Help for Topic</string>
+    <string name="help_skidpatches">\
+the number of spots on your tire that will wear out if you do skids for braking. 
+See https://sheldonbrown.com/gloss_sa-o.html#skidpatch for more info.\n\n
+The no. of skids patches is calculated using this method:\n
+1. Simplify ratio if possible (e.g. 44/16 simplifies to 11/4).\n
+2. The simplified denominator gives the no. of skid patches. If you are an ambidextrous skidder, and 
+the numerator of the simplified ratio is odd, the no. of possible skid patches doubles: \n
+See https://www.bikeforums.net/singlespeed-fixed-gear/242123-skid-patch-theorem-2.html</string>
+    <string name="help_text">Help Text for topic</string>
+    <string name="help_title">Help</string>
+    <string name="main_title">FixedGears2</string>
+    <string name="pipe"> | </string>
+    <string name="preferences_title">Preferences</string>
+    <string name="question1"> (?) </string>
+    <string name="radio_chainring">Chainring</string>
+    <string name="radio_cog">Cog</string>
+    <string name="radio_oneleg">One-leg</string>
+    <string name="radio_twolegs">Two-leg</string>
+    <string name="ring_label">Front chainring teeth:</string>
+    <string name="rpm">rpm </string>
+    <string name="sided">Two-Sided Skidder</string>
+    <string name="skid_content">\
+The no. of skid patches is calculated using this method:\n
+1. Simplify ratio if possible (e.g. 44/16 simplifies to 11/4, 			
+45/15 to 3/1, 42/15 to 14/5, and 43/15 stays at 43/15).\n
+2. The denominator then gives the no. of skid patches.\n
+3. If you are an ambidextrous skidder, and 
+the numerator of the original ratio is even, the number of possible skid patches will double. 
+See https://www.bikeforums.net/singlespeed-fixed-gear/242123-skid-patch-theorem.html
+ </string>
+    <string name="skid_label">Skid Patches</string>
+    <string name="skid_results">Skid patches: </string>
+    <string name="skid_title">Skid Patches</string>
+    <string name="spaces">   </string>
+    <string name="speed_content">"Cadence and speed based on:"</string>
+    <string name="speed_current_text"> Speed </string>
+    <string name="speed_default_text"> Speed </string>
+    <string name="speed_label">Speed</string>
+    <string name="speed_name">km/h</string>
+    <string name="speed_title">Speed/Cadence</string>
+    <string name="spinner_cog_prompt"> Cog teeth</string>
+    <string name="spinner_cog_text"> Rear Cog:</string>
+    <string name="spinner_crank_prompt"> Crank length (mm)</string>
+    <string name="spinner_crank_text"> Crank:</string>
+    <string name="spinner_ring_prompt"> Chainring teeth</string>
+    <string name="spinner_ring_text"> Chrainring:</string>
+    <string name="spinner_tire_prompt"> Tire Size x Width</string>
+    <string name="spinner_tire_text"> Tires:</string>
+    <string name="text_development">Development</string>
+    <string name="text_gainratio">Gain Ratio</string>
+    <string name="text_gearinches">Gear Inches</string>
+    <string name="text_gearinches_short">Gear-In.</string>
+    <string name="text_gearratio">Gear Ratio</string>
+    <string name="text_skidpatches">Skid Patches</string>
+    <string name="tire_default">I will use these tires</string>
+    <string name="tire_label">Selected Tire Size</string>
+    <string name="tire_text">Wider tires are also taller, giving you a slightly higher gear.</string>
+    <string name="tire_title">Wheel/Tire Sizes</string>
+    <string name="version">"v.1.29 2025-07-13</string>
+    <string name="version_num">129</string>
+</resources>

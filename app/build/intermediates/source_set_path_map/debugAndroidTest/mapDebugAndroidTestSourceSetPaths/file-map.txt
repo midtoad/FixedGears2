@@ -1,0 +1,4 @@
+org.midtoad.fixedgears2.test.app-androidTest-0 /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/build/generated/res/resValues/androidTest/debug
+org.midtoad.fixedgears2.test.app-mergeDebugAndroidTestResources-1 /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+org.midtoad.fixedgears2.test.app-mergeDebugAndroidTestResources-2 /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+org.midtoad.fixedgears2.test.app-debugAndroidTest-3 /Users/midtoad1/AndroidstudioProjects/FixedGears2/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

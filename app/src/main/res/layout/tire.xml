@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+<ScrollView 
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent">
+    -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:background="@color/puzzle_background"
+	android:orientation="horizontal"
+	android:padding="10dip">
+
+	<LinearLayout
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:orientation="vertical">
+
+		<TextView
+			android:id="@+id/tire_label"
+			android:layout_width="fill_parent"
+			android:layout_height="59dp"
+			android:layout_gravity="center"
+			android:fontFamily="sans-serif-black"
+			android:lineSpacingExtra="8sp"
+			android:text="@string/tire_label"
+			android:textSize="20sp" />
+
+		<Spinner
+			android:id="@+id/tire_spinner"
+			android:layout_width="fill_parent"
+			android:layout_height="66dp"
+			android:minHeight="50px" />
+		<!-- android:drawSelectorOnTop="True" -->
+		android:maxWidth="200dip"
+		android:prompt="@string/spinner_tire_prompt" />
+
+		<TextView
+			android:id="@+id/tire_selection"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:text="@string/tire_default"
+			android:textSize="16sp" />
+
+		<TextView
+			android:id="@+id/tire_info"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:maxWidth="300dip"
+			android:paddingBottom="10dip"
+			android:text="@string/tire_text"
+			android:textSize="20sp" />
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="bottom|center_horizontal"
+			android:orientation="horizontal">
+
+			<Button
+				android:id="@+id/button_tire_ok"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:fontFamily="sans-serif-black"
+				android:text="OK"
+				android:textSize="20sp" />
+
+			<Button
+				android:id="@+id/button_tire_cancel"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:fontFamily="sans-serif-black"
+				android:text="Cancel"
+				android:textSize="20sp" />
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>
+<!-- 
+</ScrollView>
+ -->

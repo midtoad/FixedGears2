@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:background="@color/puzzle_background"
+	android:orientation="horizontal"
+	android:padding="10dip">
+
+	<LinearLayout
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:orientation="vertical">
+
+		<TextView
+			android:id="@+id/alternate_text"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_gravity="center"
+			android:layout_marginBottom="5dip"
+			android:text="@string/alternate_text"
+			android:textSize="20sp" />
+
+		<TextView
+			android:id="@+id/alternate_results"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_gravity="center"
+			android:layout_marginBottom="5dip"
+			android:textSize="14.5sp" />
+
+		<TextView
+			android:id="@+id/alternate_instructions"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_gravity="center"
+			android:layout_marginBottom="3dip"
+			android:drawableLeft="@drawable/ic_menu_help16"
+			android:focusable="true"
+			android:text="@string/alternate_instructions2"
+			android:textSize="20sp"
+			android:textStyle="bold" />
+
+		<RadioGroup
+			android:id="@+id/group_alternate"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center"
+			android:orientation="horizontal">
+
+			<RadioButton
+				android:id="@+id/radio_chainring"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:checked="false"
+				android:text="@string/radio_chainring"
+				android:textSize="16sp" />
+			/>
+
+			<RadioButton
+				android:id="@+id/radio_cog"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:checked="false"
+				android:text="@string/radio_cog"
+				android:textSize="16sp" />
+			/>
+		</RadioGroup>
+
+		<ScrollView
+			android:layout_width="fill_parent"
+			android:layout_height="fill_parent">
+
+			<LinearLayout
+				android:layout_width="fill_parent"
+				android:layout_height="fill_parent"
+				android:orientation="vertical">
+
+				<TextView
+					android:id="@+id/alternate_header"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_gravity="center"
+					android:layout_marginBottom="3dip"
+					android:text="@string/alternate_header"
+					android:textSize="20sp"
+					android:textStyle="bold" />
+
+				<TextView
+					android:id="@+id/alternate_items"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_gravity="center"
+					android:layout_marginBottom="3dip"
+					android:scrollbarAlwaysDrawVerticalTrack="true"
+					android:text="@string/spaces"
+					android:textSize="12.5sp" />
+			</LinearLayout>
+		</ScrollView>
+	</LinearLayout>
+</LinearLayout>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- version is  in strings.xml-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+	android:installLocation="auto">
+    <application
+		android:exported="false"
+		android:icon="@drawable/icon_fixedgears"
+		android:label="@string/app_name">
+        <activity android:name="org.midtoad.fixedgears2.FixedGears"
+			  android:exported="true"
+              android:label="@string/app_name"
+              android:versionCode="@string/version_num"
+			  android:versionName="@string/version"
+			  android:configChanges="locale"
+			  android:screenOrientation="portrait"
+			>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".About"
+              android:label="@string/about_title"
+              android:theme="@android:style/Theme.Dialog"
+			  android:configChanges="locale" 
+				  >                 
+        </activity>
+        <activity android:name=".Tire"
+              android:label="@string/tire_title"
+              android:theme="@android:style/Theme.Dialog"
+			  android:configChanges="locale" 
+				 >
+        </activity>
+        <activity android:name=".Speed"
+              android:label="@string/speed_title"
+              android:theme="@android:style/Theme.Dialog"
+			  android:configChanges="locale" 
+				  >                 
+        </activity>
+        <activity android:name=".Skids"
+              android:label="@string/skid_title"
+              android:theme="@android:style/Theme.Dialog"
+			  android:configChanges="locale" 
+				  >                 
+        </activity>
+        <activity android:name=".SkidsView"
+			  android:screenOrientation="portrait"
+              android:label="@string/skid_title"
+              android:theme="@android:style/Theme.Dialog"
+			  android:configChanges="locale" 
+				  >                 
+        </activity>
+        <activity android:name=".Drivetrain"
+              android:label="@string/drivetrain_title"
+			  android:configChanges="locale" 
+				  >                 
+        </activity>
+        <activity android:name=".Alternate"
+              android:label="@string/alternate_title"
+			  android:configChanges="locale" 
+				  >                 
+        </activity>
+        <activity android:name=".Help"
+        	  android:label="@string/help_title"
+              android:theme="@android:style/Theme.Dialog"
+			  android:configChanges="locale" 
+				  >                 
+        </activity> 
+        <activity android:name=".EditPreferences"
+        	  android:label="@string/preferences_title"
+			  android:configChanges="locale" 
+				  >                 
+        </activity> 
+    </application>
+	<supports-screens
+		android:anyDensity="true"
+		android:largeScreens="true"
+		android:normalScreens="true"
+		android:smallScreens="true" />
+</manifest> 

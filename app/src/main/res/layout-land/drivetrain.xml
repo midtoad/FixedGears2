@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This version is for landscape layout -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:background="@color/puzzle_background"
+	android:orientation="horizontal"
+	android:paddingLeft="5dp"
+	android:paddingTop="10dp"
+	android:paddingRight="5dp"
+	android:paddingBottom="5dp">
+
+	<LinearLayout
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"
+		android:layout_gravity="top"
+		android:orientation="vertical">
+
+		<TableLayout
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content">
+
+			<TableRow>
+
+				<TextView
+					android:id="@+id/crank_label"
+					android:layout_width="wrap_content"
+					android:layout_height="fill_parent"
+					android:text="@string/spinner_crank_text"
+					android:textSize="20sp" />
+
+				<TextView
+					android:id="@+id/ring_label"
+					android:layout_width="wrap_content"
+					android:layout_height="fill_parent"
+					android:text="@string/spinner_ring_text"
+					android:textSize="20sp" />
+
+				<TextView
+					android:id="@+id/cog_label"
+					android:layout_width="wrap_content"
+					android:layout_height="fill_parent"
+					android:text="@string/spinner_cog_text"
+					android:textSize="20sp" />
+			</TableRow>
+
+			<TableRow>
+
+				<Spinner
+					android:id="@+id/crank_spinner"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:drawSelectorOnTop="true"
+					android:minWidth="100dip"
+					android:padding="3dip"
+					android:prompt="@string/spinner_crank_prompt" />
+
+				<Spinner
+					android:id="@+id/ring_spinner"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:drawSelectorOnTop="true"
+					android:padding="3dip"
+					android:prompt="@string/spinner_ring_prompt" />
+
+				<Spinner
+					android:id="@+id/cog_spinner"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:drawSelectorOnTop="true"
+					android:padding="3dip"
+					android:prompt="@string/spinner_cog_prompt" />
+
+				<TextView
+					android:layout_width="wrap_content"
+					android:layout_height="fill_parent"
+					android:text="   " />
+
+				<Button
+					android:id="@+id/button_apply"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Apply"
+					android:textSize="20sp" />
+
+				<Button
+					android:id="@+id/button_ok"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="OK"
+					android:textSize="20sp" />
+
+				<Button
+					android:id="@+id/button_cancel"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Cancel"
+					android:textSize="20sp" />
+			</TableRow>
+
+			<TableRow>
+
+				<TextView
+					android:id="@+id/all_selection"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:layout_span="3"
+					android:text="@string/all_default"
+					android:textSize="9.5sp" />
+			</TableRow>
+
+			<View
+				android:layout_height="2dip"
+				android:background="#FF909090" />
+		</TableLayout>
+
+		<TableLayout
+			android:layout_width="fill_parent"
+			android:layout_height="fill_parent"
+			android:stretchColumns="*">
+
+			<TableRow>
+
+				<TextView
+					android:id="@+id/text_development"
+					android:drawableLeft="@drawable/ic_menu_help16"
+					android:focusable="true"
+					android:padding="3dip"
+					android:text="@string/text_development"
+					android:textSize="20sp"
+					android:textStyle="italic" />
+
+				<TextView
+					android:id="@+id/text_gearratio"
+					android:drawableLeft="@drawable/ic_menu_help16"
+					android:focusable="true"
+					android:padding="3dip"
+					android:text="@string/text_gearratio"
+					android:textSize="20sp"
+					android:textStyle="italic" />
+
+				<TextView
+					android:id="@+id/text_gainratio"
+					android:drawableLeft="@drawable/ic_menu_help16"
+					android:focusable="true"
+					android:padding="3dip"
+					android:text="@string/text_gainratio"
+					android:textSize="20sp"
+					android:textStyle="italic" />
+
+				<TextView
+					android:id="@+id/text_gearinches"
+					android:drawableLeft="@drawable/ic_menu_help16"
+					android:focusable="true"
+					android:padding="3dip"
+					android:text="@string/text_gearinches"
+					android:textSize="20sp"
+					android:textStyle="italic" />
+
+				<TextView
+					android:id="@+id/text_skidpatches"
+					android:drawableLeft="@drawable/ic_menu_help16"
+					android:focusable="true"
+					android:padding="3dip"
+					android:text="@string/text_skidpatches"
+					android:textSize="20sp"
+					android:textStyle="italic" />
+			</TableRow>
+
+			<TableRow>
+
+				<TextView
+					android:id="@+id/num_development"
+					android:gravity="center"
+					android:padding="3dip"
+					android:textSize="12.5sp" />
+
+				<TextView
+					android:id="@+id/num_gearratio"
+					android:gravity="center"
+					android:padding="3dip"
+					android:textSize="12.5sp" />
+
+				<TextView
+					android:id="@+id/num_gainratio"
+					android:gravity="center"
+					android:padding="3dip"
+					android:textSize="12.5sp" />
+
+				<TextView
+					android:id="@+id/num_gearinches"
+					android:gravity="center"
+					android:padding="3dip"
+					android:textSize="12.5sp" />
+
+				<TextView
+					android:id="@+id/num_skidpatches"
+					android:gravity="center"
+					android:padding="3dip"
+					android:textSize="12.5sp" />
+			</TableRow>
+		</TableLayout>
+	</LinearLayout>
+</LinearLayout>
+		

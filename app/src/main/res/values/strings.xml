@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+   <string name="app_name">FixedGears2</string>
+   <string name="main_title">FixedGears2</string>
+   <string name="drivetrain_label">Drivetrain / Gearing</string>
+   <string name="tire_label">Selected Tire Size</string>
+   <string name="about_label">About</string>
+   <string name="skid_label">Skid Patches</string>
+   <string name="speed_label">Speed</string>
+   <string name="alternate_label">Alternate Gearing</string>
+   <string name="crank_label">Crank Length (mm):</string>
+   <string name="ring_label">Front chainring teeth:</string>
+   <string name="cog_label">Rear cog teeth:</string>
+   
+   <string name="alternate_title">Alternate Gearing</string>
+   <string name="drivetrain_title">Drivetrain / Gearing</string>
+   <string name="speed_title">Speed/Cadence</string>
+   <string name="skid_title">Skid Patches</string>
+   <string name="tire_title">Wheel/Tire Sizes</string>
+   <string name="about_title">About Fixed Gears2</string>
+   <string name="preferences_title">Preferences</string>
+
+    <string name="all_default">I will use this drivetrain></string>
+	<string name="tire_default">I will use these tires</string>
+	
+    <string name="spinner_crank_text"> Crank:</string>
+    <string name="spinner_ring_text"> Chrainring:</string>
+    <string name="spinner_cog_text"> Rear Cog:</string>
+    <string name="spinner_tire_text"> Tires:</string>
+    <string name="spinner_crank_prompt"> Crank length (mm)</string>
+    <string name="spinner_ring_prompt"> Chainring teeth</string>
+    <string name="spinner_cog_prompt"> Cog teeth</string>
+    <string name="spinner_tire_prompt"> Tire Size x Width</string>
+    
+    <string name="button_apply">Apply</string>
+    <string name="button_close">Close</string>
+
+	<string name="text_development">Development</string>
+	<string name="text_gearratio">Gear Ratio</string>
+	<string name="text_gainratio">Gain Ratio</string>
+	<string name="text_gearinches">Gear Inches</string>
+	<string name="text_gearinches_short">Gear-In.</string>
+	<string name="text_skidpatches">Skid Patches</string>
+
+	<string name="cadence_current_label">Current: </string>	
+	<string name="cadence_default_label">Default: </string>
+	<string name="cadence_default_text">Cadence </string>
+	<string name="cadence_current_text">Cadence </string>
+	<string name="currentdefault_label">(Current | Default)</string>
+	<string name="speed_content">"Cadence and speed based on:"</string>
+	<string name="speed_default_text"> Speed </string>
+	<string name="speed_current_text"> Speed </string>
+	<string name="speed_name">km/h</string><!-- default value -->
+	<string name="radio_cog">Cog</string>
+	<string name="rpm">rpm </string>
+	<string name="spaces">   </string>
+	<string name="pipe"> | </string>
+	
+	<string name="radio_chainring">Chainring</string>
+	<string name="alternate_ring_init">-tooth chainring</string>
+	<string name="alternate_cog_init">-tooth cog</string>
+	<string name="alternate_drivetrain">Ring/Cog</string>
+	<string name="alternate_header">Ring|Cog|Gear-In.</string>
+	<string name="alternate_instructions">Choose which element to start from: </string>
+	<string name="alternate_instructions2"> Start with: </string>
+	
+	<string name="skid_results">Skid patches: </string>
+	<string name="radio_oneleg">One-leg</string>
+	<string name="radio_twolegs">Two-leg</string>
+	
+	<string name="help_title">Help</string>
+	<string name="help_label">Help for Topic</string>
+	<string name="help_text">Help Text for topic</string>
+	<string name="help_development">\
+the distance your rear wheel advances for one revolution of the crank. 
+It\'s equal to the wheel\'s circumference (i.e. diameter x Pi) times gear ratio. \n
+A road bike\'s 52/13 yields: 8.64m.\nA mountain bike\'s 24/28 yields: 1.78m\n
+See https://sheldonbrown.com/gloss_da-o.html#development for more info.</string>
+	<string name="help_gearratio">\
+the ratio of the number of teeth in your front chainring divided by
+the number in your rear cog.\n\n
+Examples:\n
+52/13 = 4:1 = 4.0\n
+48/16 = 3:1 = 3.0\n
+44/20 = 22/10 = 2.2</string>
+	<string name="help_gainratio">\
+the distance (say, inches) your rear wheel travels for each inch your pedal travels in its orbit. It\'s a pure ratio.\n\n
+It\'s calculated as the Radius Ratio x Gear Ratio, where:\n
+Radius Ratio = Rear wheel radius / Crank length.\n\n
+See https://sheldonbrown.com/gloss_g.html#gain for more info.
+</string>
+	<string name="help_gearinches">\
+the gear ratio times the diameter of the wheel in inches.\n\n
+Many fixed-gear bikes use 60-80 inches. The lowest gear on most mountain bikes is around 22-26 inches. 
+The highest gear on road racing bikes is usually around 108-110 inches.\n\n
+See https://sheldonbrown.com/gloss_g.html#gearinch for more info.</string>
+
+	<string name="help_skidpatches">\
+the number of spots on your tire that will wear out if you do skids for braking. 
+See https://sheldonbrown.com/gloss_sa-o.html#skidpatch for more info.\n\n
+The no. of skids patches is calculated using this method:\n
+1. Simplify ratio if possible (e.g. 44/16 simplifies to 11/4).\n
+2. The simplified denominator gives the no. of skid patches. If you are an ambidextrous skidder, and 
+the numerator of the simplified ratio is odd, the no. of possible skid patches doubles: \n
+See https://www.bikeforums.net/singlespeed-fixed-gear/242123-skid-patch-theorem-2.html</string>
+
+	<string name="version">"v.1.29 2025-07-13</string>
+	<string name="version_num">129</string>
+	<!-- version is also in manifest.xml-->
+	<string name="question1"> (?) </string>
+	
+    <string name="about_text">\
+Fixed Gears 2 is a simple bicycle gearing calculator for
+the Android platform, inspired by Sheldon Brown\'s on-line gear calculator.\n
+For more info, contact:\n fixedgearsapp@gmail.com, and follow us on Twitter at https://x.com/fixedgearsapp
+	</string>
+	<string name="copyright_text">\
+The icon is copyright user icontexto (c) at  https://www.deviantart.com/.
+	</string>
+	<string name="tire_text">Wider tires are also taller, giving you a slightly higher gear.</string>
+	<string name="alternate_text">Find an alternate chainring or sprocket\nwith (nearly) the same gearing as:</string>
+	<string name="help_alternate">\
+Say you like a certain drivetrain (say 44/17) and its gearing (about 70 gear-inches) but don\'t have
+44/17 parts lying around. What to do? If you have a 19-tooth cog available, click on the Cog radio-button,
+find the 19-tooth cog, and notice that a 49-tooth chainring gives nearly identical gearing.\n
+Similarly, if you have a 42-tooth chainring lying around, click on the Chainring radio-button and find that a 16-tooth cog
+ will give you nearly 70 gear-inches. Either way, confirm your choice with the skid-patch calculator.
+  </string>
+ <string name="skid_content">\
+The no. of skid patches is calculated using this method:\n
+1. Simplify ratio if possible (e.g. 44/16 simplifies to 11/4, 			
+45/15 to 3/1, 42/15 to 14/5, and 43/15 stays at 43/15).\n
+2. The denominator then gives the no. of skid patches.\n
+3. If you are an ambidextrous skidder, and 
+the numerator of the original ratio is even, the number of possible skid patches will double. 
+See https://www.bikeforums.net/singlespeed-fixed-gear/242123-skid-patch-theorem.html
+ </string>
+ <string name="sided">Two-Sided Skidder</string>
+ <string name="button_view">View</string>
+ <string name="button_help">Help</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/puzzle_background"
+    android:orientation="horizontal"
+    android:padding="15dip">
+
+   <LinearLayout
+       android:layout_width="fill_parent"
+       android:layout_height="wrap_content"
+       android:layout_gravity="center"
+       android:orientation="vertical"
+       android:paddingLeft="20dip"
+       android:paddingRight="20dip">
+
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_gravity="center"
+          android:layout_marginBottom="20dip"
+          android:text="@string/main_title"
+          android:textSize="24.5sp"
+          android:textStyle="bold" />
+
+      <TableLayout
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_gravity="center"
+          android:stretchColumns="*">
+
+         <TableRow>
+
+            <Button
+                android:id="@+id/drivetrain_button"
+                android:text="@string/drivetrain_label" />
+
+            <Button
+                android:id="@+id/tire_button"
+                android:text="@string/tire_label" />
+         </TableRow>
+
+         <TableRow>
+
+            <Button
+                android:id="@+id/speed_button"
+                android:text="@string/speed_label" />
+
+            <Button
+                android:id="@+id/skid_button"
+                android:text="@string/skid_label" />
+         </TableRow>
+
+         <TableRow>
+
+            <Button
+                android:id="@+id/alternate_button"
+                android:text="@string/alternate_label" />
+
+            <Button
+                android:id="@+id/about_button"
+                android:text="@string/about_label" />
+         </TableRow>
+      </TableLayout>
+   </LinearLayout>
+</LinearLayout>

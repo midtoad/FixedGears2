@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/windowBackground"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:padding="30dip">
+
+   <LinearLayout
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_gravity="center"
+       android:orientation="vertical">
+
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_gravity="center"
+          android:layout_marginBottom="25dip"
+          android:text="@string/main_title"
+          android:textSize="42sp"
+          android:textStyle="bold" />
+
+      <Button
+          android:id="@+id/tire_button"
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content"
+          android:text="@string/tire_title"
+          android:textSize="24sp" />
+
+      <Button
+          android:id="@+id/drivetrain_button"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:text="@string/drivetrain_title"
+          android:textSize="24sp" />
+
+      <Button
+          android:id="@+id/skid_button"
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content"
+          android:text="@string/skid_title"
+          android:textSize="24sp" />
+
+      <Button
+          android:id="@+id/speed_button"
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content"
+          android:text="@string/speed_title"
+          android:textSize="24sp" />
+
+      <Button
+          android:id="@+id/alternate_button"
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content"
+          android:text="@string/alternate_title"
+          android:textSize="24sp" />
+
+      <Button
+          android:id="@+id/about_button"
+          android:layout_width="fill_parent"
+          android:layout_height="wrap_content"
+          android:text="@string/about_title"
+          android:textSize="18sp" />
+   </LinearLayout>
+</LinearLayout>

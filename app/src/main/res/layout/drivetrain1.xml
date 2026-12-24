@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+   xmlns:android="http://schemas.android.com/apk/res/android"
+   android:background="@color/background"
+   android:layout_height="fill_parent"
+   android:layout_width="fill_parent"
+   android:padding="20dip"
+   android:orientation="horizontal">
+   <LinearLayout
+      android:orientation="vertical"
+      android:layout_height="wrap_content"
+      android:layout_width="fill_parent"
+      android:layout_gravity="center">
+		<TextView
+			android:id="@+id/crank_label"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:text="@string/crank_label"
+			/>
+	  	<Spinner android:id="@+id/crank_spinner"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:drawSelectorOnTop="true"
+	        android:prompt="@string/spinner_crank_prompt"
+			/>
+
+		<TextView
+			android:id="@+id/ring_label"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:text="@string/ring_label"
+			/>
+	  	<Spinner android:id="@+id/ring_spinner"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:drawSelectorOnTop="true"
+	        android:prompt="@string/spinner_ring_prompt"
+			/>
+
+		<TextView
+			android:id="@+id/cog_label"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:text="@string/cog_label"
+			/>
+	  	<Spinner android:id="@+id/cog_spinner"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:drawSelectorOnTop="true"
+	        android:prompt="@string/spinner_cog_prompt"
+			/>
+		<TextView
+			android:id="@+id/all_selection"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:text="@string/all_default"
+	        android:textSize="9.5sp" />
+			/> 
+		<LinearLayout
+		    	android:orientation="horizontal"
+		    	android:layout_width="fill_parent"
+		    	android:layout_height="wrap_content"
+		    	android:gravity="right|bottom"
+		    	>
+			<Button
+				android:id = "@+id/button_apply"
+		        android:layout_width="wrap_content"
+		        android:layout_height="wrap_content"
+		        android:text="OK" />
+			<Button
+				android:id = "@+id/button_cancel"
+		        android:layout_width="wrap_content"
+		        android:layout_height="wrap_content"
+		        android:text="Cancel" />
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>
